@@ -1,0 +1,6 @@
+*__pycache__*
+
+dataset/
+results
+docs
+dataset/utils/LEAF/data/shakespeare/data/
